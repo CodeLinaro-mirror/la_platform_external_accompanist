@@ -15,8 +15,12 @@ android_library {
 
     ],
     sdk_version: "33",
-    min_sdk_version: "21",
+    min_sdk_version: "23",
     visibility: [
         "//external/jetpack-camera-app:__subpackages__",
+    ],
+    apex_available: [
+        "//apex_available:platform",
+        "com.android.mediaprovider",
     ],
 }
