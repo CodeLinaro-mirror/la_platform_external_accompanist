@@ -19,4 +19,8 @@ android_library {
     visibility: [
         "//external/jetpack-camera-app:__subpackages__",
     ],
+    apex_available: [
+        "//apex_available:platform",
+        "com.android.mediaprovider",
+    ],
 }
